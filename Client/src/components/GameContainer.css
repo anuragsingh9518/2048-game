@@ -1,0 +1,39 @@
+/* client/src/components/GameContainer.css */
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  background-color: #bbada0; /* Main board background */
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  transition: opacity 0.3s ease;
+  position: relative;
+}
+
+.game-container.disabled {
+  opacity: 0.7;
+  pointer-events: none; /* Disable interaction */
+}
+
+.game-container-header {
+  display: flex;
+  justify-content: space-between; /* This will be overridden by App.tsx scores */
+  align-items: center;
+  width: 100%; /* Should match GameGrid width if needed */
+  padding: 0 5px;
+}
+
+.board-title {
+  font-size: 1.2em;
+  color: #f9f6f2;
+  font-weight: bold;
+}
+
+.board-description {
+  font-size: 0.9em;
+  color: #f9f6f2;
+  margin-top: 5px;
+  text-align: center;
+}

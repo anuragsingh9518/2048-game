@@ -1,0 +1,21 @@
+/* client/src/components/GameGrid.css */
+.game-grid-container {
+  width: 424px; /* 4 cells * 100px + 5 gaps * 6px = 424px (example) */
+  height: 424px;
+  background-color: #b9aea0; /* Darker background for grid area */
+  border-radius: 6px;
+  padding: 6px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  gap: 6px;
+  position: relative; /* For absolutely positioned tiles */
+  box-sizing: border-box;
+}
+
+.grid-cell {
+  width: 100px; /* Adjusted cell size for better fit */
+  height: 100px;
+  background-color: rgba(238, 228, 218, 0.35); /* Lighter background for empty cells */
+  border-radius: 3px;
+}

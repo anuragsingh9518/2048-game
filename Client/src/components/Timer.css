@@ -1,0 +1,22 @@
+/* client/src/components/Timer.css */
+.timer-display {
+  font-size: 2.5em; /* Larger to match screenshot */
+  font-weight: bold;
+  color: #776e65; /* Darker color */
+  background-color: #eee4da; /* Light background */
+  padding: 5px 15px;
+  border-radius: 4px;
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+}
+
+.timer-label {
+  font-size: 0.6em; /* Smaller label for "Time Left" if added */
+  color: #bbada0;
+  margin-right: 5px;
+}
+
+.timer-value {
+  color: #776e65;
+}

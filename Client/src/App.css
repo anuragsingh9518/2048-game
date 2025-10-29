@@ -1,0 +1,81 @@
+/* client/src/App.css */
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 20px;
+}
+
+.game-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.main-title {
+  font-size: 4em;
+  font-weight: bold;
+  color: #776e65;
+  margin: 0;
+  line-height: 1;
+}
+
+.subtitle {
+  font-size: 1.1em;
+  color: #8f7a66;
+  margin-top: 5px;
+}
+
+.game-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 700px; /* Aligns with the overall game board width */
+  margin-bottom: 20px;
+  gap: 20px;
+}
+
+.score-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: #bbada0;
+  padding: 8px 15px;
+  border-radius: 4px;
+  color: #f9f6f2;
+  font-weight: bold;
+  min-width: 80px;
+  text-align: center;
+}
+
+.score-panel.right {
+  align-items: flex-end;
+}
+
+.score-panel .score-label {
+  font-size: 0.8em;
+  opacity: 0.8;
+}
+
+.score-panel .score-value {
+  font-size: 1.5em;
+  line-height: 1;
+}
+
+.game-boards-wrapper {
+  display: flex;
+  gap: 25px; /* Gap between the two 2048 game containers */
+  justify-content: center;
+  flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+.status-message {
+  margin-top: 20px;
+  font-size: 1.3em;
+  color: #8f7a66;
+  font-weight: bold;
+  text-align: center;
+}

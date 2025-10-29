@@ -1,0 +1,39 @@
+/* client/src/components/Tile.css */
+.tile {
+  position: absolute;
+  width: 100px; /* Matches grid-cell width */
+  height: 100px;
+  border-radius: 3px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: #f9f6f2; /* Default text color for tiles */
+  transition: transform 0.1s ease-in-out, background-color 0.1s ease-in-out;
+  z-index: 2; /* Ensure tiles are above cells */
+  font-size: 3em; /* Default font size */
+}
+
+/* Specific colors and font sizes for different tile values */
+.tile-2 { background: #eee4da; color: #776e65; }
+.tile-4 { background: #ede0c8; color: #776e65; }
+.tile-8 { background: #f2b179; font-size: 2.8em; }
+.tile-16 { background: #f59563; font-size: 2.8em; }
+.tile-32 { background: #f67c5f; font-size: 2.8em; }
+.tile-64 { background: #f65e3b; font-size: 2.8em; }
+.tile-128 { background: #edcf72; font-size: 2.2em; }
+.tile-256 { background: #edcc61; font-size: 2.2em; }
+.tile-512 { background: #edc850; font-size: 2.2em; }
+.tile-1024 { background: #edc53f; font-size: 1.8em; }
+.tile-2048 { background: #edc22e; font-size: 1.8em; }
+/* Add more styles for higher tile values if needed (4096, 8192, etc.) */
+
+/* Adjust font size for larger numbers to fit */
+.tile-128, .tile-256, .tile-512 { font-size: 2.2em; }
+.tile-1024, .tile-2048 { font-size: 1.8em; }
+.tile-4096, .tile-8192 { font-size: 1.5em; } /* Example */
+
+/* Positioning classes (for debugging or if you don't use transform) */
+/* .tile-position-0-0 { top: 6px; left: 6px; } */
+/* .tile-position-0-1 { top: 6px; left: 112px; } */
+/* ...and so on for all 16 positions */
